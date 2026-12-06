@@ -42,6 +42,9 @@ fa-user-cog
 fa-user-friends
 fa-user-group
 fa-users
+fa-spinner
+fa-plug-circle-minus
+fa-circle-check
 
 # --- Remplaçants de Bootstrap Icons et Ionicons ---
 fa-house
