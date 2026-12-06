@@ -1,0 +1,205 @@
+# Icônes Font Awesome disponibles sur le forum Cloud City 2177.
+# Une icône par ligne, sans "fa-solid" ni "fas" : juste son nom (ex. fa-house).
+# Le texte après # est un commentaire. Ajoute une icône, enregistre : le reste est automatique.
+# Cherche les noms ici (icônes gratuites seulement) : https://fontawesome.com/search?ic=free
+
+# --- Templates et modules JS ---
+fa-bell
+fa-book-bookmark
+fa-book-open
+fa-calendar-week
+fa-chevron-down
+fa-chevron-right
+fa-chevron-up
+fa-child
+fa-city
+fa-clock
+fa-envelope-open-text
+fa-envelope-open
+fa-exclamation-triangle
+fa-face-meh
+fa-globe-americas
+fa-inbox
+fa-info-circle
+fa-language
+fa-link
+fa-mail-bulk
+fa-microchip
+fa-network-wired
+fa-pen
+fa-person-walking-luggage
+fa-quote-left
+fa-scale-balanced
+fa-sd-card
+fa-sign-out-alt
+fa-signal
+fa-sitemap
+fa-table-list
+fa-temperature-low
+fa-trash
+fa-university
+fa-user-cog
+fa-user-friends
+fa-user-group
+fa-users
+
+# --- Remplaçants de Bootstrap Icons et Ionicons ---
+fa-house
+fa-plus
+fa-check
+fa-circle-xmark
+fa-xmark
+fa-bell-slash
+fa-key
+fa-envelope
+fa-reply
+
+# --- Utilisées dans des messages publics du forum (relevé du 6 décembre 2026) ---
+fa-address-card                 # /t427-aisha-sky-above-earth-below-and-peace-within
+fa-adn                          # /t1857-religions
+fa-angle-up                     # /t1116-valerian-zacarias
+fa-ankh                         # /t1857-religions
+fa-arrow-down                   # /t346-le-guide-de-demarrage
+fa-arrow-down-long              # /t1857-religions
+fa-ban                          # /t1032-la-cyber-boutique
+fa-basket-shopping              # /t39-loisirs
+fa-beer-mug-empty               # /t1786-patch-update-n20-janvier-2026
+fa-book                         # /t1625-la-guerre-des-rois-recensement-des-rps
+fa-brain                        # /t1116-valerian-zacarias
+fa-briefcase                    # /t1567-explications-les-factions
+fa-briefcase-medical            # /t38-communications-et-technologies
+fa-building-ngo                 # /t40-societe-et-quotidien
+fa-building-shield              # /t1033-patch-update-n9-fevrier-2025
+fa-burst                        # /t160-joi-fuck-you-i-won-t-do-what-you-tell-me
+fa-calendar-days                # /t154-le-jeu-de-la-dame
+fa-canadian-maple-leaf          # /t1857-religions
+fa-capsules                     # /t1032-la-cyber-boutique
+fa-cash-register                # /t1737-patch-update-n19-decembre-2025
+fa-chart-line                   # /t2250-patch-update-n26-juillet-2026
+fa-chess-queen                  # /t154-le-jeu-de-la-dame
+fa-child-dress                  # /t160-joi-fuck-you-i-won-t-do-what-you-tell-me
+fa-circle-exclamation           # /t1034-le-marche-clandestin
+fa-circle-info                  # /t1032-la-cyber-boutique
+fa-clipboard-check              # /t715-patch-update-n5-octobre-2024
+fa-clipboard-user               # /t1567-explications-les-factions
+fa-code                         # /t1857-religions
+fa-coins                        # /t1032-la-cyber-boutique
+fa-comment                      # /t160-joi-fuck-you-i-won-t-do-what-you-tell-me
+fa-comments                     # /t160-joi-fuck-you-i-won-t-do-what-you-tell-me
+fa-comments-dollar              # /t2344-patch-update-n28-septembre-2026
+fa-cross                        # /t1857-religions
+fa-dharmachakra                 # /t1857-religions
+fa-dice                         # /t1034-le-marche-clandestin
+fa-door-open                    # /t1674-patch-update-n18-novembre-2025
+fa-drumstick-bite               # /t37-sante-nourriture-et-boissons
+fa-dumbbell                     # /t1034-le-marche-clandestin
+fa-earth-americas               # /t40-societe-et-quotidien
+fa-earth-europe                 # /t48-la-nesu
+fa-exclamation-circle           # /t100-proposer-un-scenario
+fa-explosion                    # /t1786-patch-update-n20-janvier-2026
+fa-eye                          # /t160-joi-fuck-you-i-won-t-do-what-you-tell-me
+fa-eye-low-vision               # /t55-gameplay-les-regles-du-piratage
+fa-face-angry                   # /t160-joi-fuck-you-i-won-t-do-what-you-tell-me
+fa-face-frown                   # /t427-aisha-sky-above-earth-below-and-peace-within
+fa-face-kiss-wink-heart         # /t2183-patch-update-n25-juin-2026
+fa-face-smile                   # /t160-joi-fuck-you-i-won-t-do-what-you-tell-me
+fa-file                         # /t1032-la-cyber-boutique
+fa-file-code                    # /t160-joi-fuck-you-i-won-t-do-what-you-tell-me
+fa-file-lines                   # /t38-communications-et-technologies
+fa-file-video                   # /t1737-patch-update-n19-decembre-2025
+fa-file-waveform                # /t55-gameplay-les-regles-du-piratage
+fa-flask                        # /t154-le-jeu-de-la-dame
+fa-folder-open                  # /t154-le-jeu-de-la-dame
+fa-gamepad                      # /t39-loisirs
+fa-gavel                        # /t1568-patch-update-n16-septembre-2025
+fa-ghost                        # /t1940-cloud-city-tv-news-octobre-2178
+fa-glass-water                  # /t37-sante-nourriture-et-boissons
+fa-graduation-cap               # /t1674-patch-update-n18-novembre-2025
+fa-guitar                       # /t2250-patch-update-n26-juillet-2026
+fa-gun                          # /t1034-le-marche-clandestin
+fa-hand                         # /t346-le-guide-de-demarrage
+fa-hand-fist                    # /t154-le-jeu-de-la-dame
+fa-hand-holding-heart           # /t2434-leni-whatever-it-takes
+fa-hand-spock                   # /t1860-patch-update-n21-fevrier-2026
+fa-handcuffs                    # /t1033-patch-update-n9-fevrier-2025
+fa-heart-pulse                  # /t154-le-jeu-de-la-dame
+fa-indian-rupee-sign            # /t427-aisha-sky-above-earth-below-and-peace-within
+fa-infinity                     # /t55-gameplay-les-regles-du-piratage
+fa-lightbulb                    # /t1032-la-cyber-boutique
+fa-list                         # /t154-le-jeu-de-la-dame
+fa-lock                         # /t1421-explications-les-rps-intrigues
+fa-magnifying-glass             # /t2404-patch-update-n29-octobre-2026
+fa-marker                       # /t40-societe-et-quotidien
+fa-martini-glass                # /t2344-patch-update-n28-septembre-2026
+fa-mask                         # /t1034-le-marche-clandestin
+fa-medapps                      # /t154-le-jeu-de-la-dame
+fa-memory                       # /t1116-valerian-zacarias
+fa-microphone-lines-slash       # /t2434-leni-whatever-it-takes
+fa-money-check-dollar           # /t364-house-of-cards
+fa-moon                         # /t1857-religions
+fa-mug-hot                      # /t792-patch-update-n6-novembre-2024
+fa-music                        # /t160-joi-fuck-you-i-won-t-do-what-you-tell-me
+fa-newspaper                    # /t792-patch-update-n6-novembre-2024
+fa-om                           # /t1857-religions
+fa-peace                        # /t427-aisha-sky-above-earth-below-and-peace-within
+fa-people-group                 # /t1162-valerian-the-man-with-the-child-in-his-eyes
+fa-people-roof                  # /t427-aisha-sky-above-earth-below-and-peace-within
+fa-person                       # /t1034-le-marche-clandestin
+fa-person-circle-exclamation    # /t1032-la-cyber-boutique
+fa-person-circle-question       # /t154-le-jeu-de-la-dame
+fa-person-digging               # /t1034-le-marche-clandestin
+fa-person-dress                 # /t160-joi-fuck-you-i-won-t-do-what-you-tell-me
+fa-person-rifle                 # /t1034-le-marche-clandestin
+fa-pills                        # /t345-activites-illicites
+fa-receipt                      # /t1032p105-la-cyber-boutique
+fa-robot                        # /t1344-happy-birthday-cloud-city
+fa-rocket                       # /t1491-patch-update-n15-aout-2025
+fa-sack-xmark                   # /t1123-patch-update-n10-mars-2025
+fa-satellite-dish               # /t1034-le-marche-clandestin
+fa-screwdriver-wrench           # /t1034-le-marche-clandestin
+fa-shield-halved                # /t38-communications-et-technologies
+fa-shoe-prints                  # /t346-le-guide-de-demarrage
+fa-shuttle-space                # /t1162-valerian-the-man-with-the-child-in-his-eyes
+fa-skull                        # /t142-nayara-valente
+fa-skull-crossbones             # /t144-luke-aldridge
+fa-smoking                      # /t2434-leni-whatever-it-takes
+fa-snowflake                    # /t2100-patch-update-n24-mai-2026
+fa-snowman                      # /t154-le-jeu-de-la-dame
+fa-space-awesome                # /t1221-patch-update-n11-avril-2025
+fa-spray-can                    # /t406-patch-update-n2-juillet-2024
+fa-staff-snake                  # /t1116-valerian-zacarias
+fa-star-and-crescent            # /t1857-religions
+fa-star-of-david                # /t1857-religions
+fa-stethoscope                  # /t536-patch-update-n3-aout-2024
+fa-street-view                  # /t1116-valerian-zacarias
+fa-syringe                      # /t623-patch-update-n4-septembre-2024
+fa-tablets                      # /t1034-le-marche-clandestin
+fa-taxi                         # /t2434-leni-whatever-it-takes
+fa-thumbs-down                  # /t1857-religions
+fa-timeline                     # /t154-le-jeu-de-la-dame
+fa-torii-gate                   # /t1857-religions
+fa-triangle-exclamation         # /t1032-la-cyber-boutique
+fa-truck-medical                # /t1420-patch-update-n14-juillet-2025
+fa-truck-plane                  # /t40-societe-et-quotidien
+fa-tv                           # /t39-loisirs
+fa-user-astronaut               # /t1034-le-marche-clandestin
+fa-user-doctor                  # /t1034-le-marche-clandestin
+fa-user-ninja                   # /t160-joi-fuck-you-i-won-t-do-what-you-tell-me
+fa-user-pen                     # /t1567-explications-les-factions
+fa-user-secret                  # /t1568-patch-update-n16-septembre-2025
+fa-user-tag                     # /t1116-valerian-zacarias
+fa-user-tie                     # /t2434-leni-whatever-it-takes
+fa-utensils                     # /t37-sante-nourriture-et-boissons
+fa-video                        # /t39-loisirs
+fa-weight-scale                 # /t160-joi-fuck-you-i-won-t-do-what-you-tell-me
+fa-whiskey-glass                # /t160-joi-fuck-you-i-won-t-do-what-you-tell-me
+fa-wifi                         # /t1628-patch-update-n17-octobre-2025
+fa-wolf-pack-battalion          # /t364-house-of-cards
+fa-xmarks-lines                 # /t1420-patch-update-n14-juillet-2025
+fa-yin-yang                     # /t1857-religions
+
+# Pas disponibles en version gratuite, donc invisibles même avec Font Awesome complet :
+# fa-brake-warning                /t131-modele-de-fiche-de-presentation
+# fa-house-building               /t1567-explications-les-factions
+# fa-lightbulb-on                 /t346-le-guide-de-demarrage
+# fa-paw-claws                    /t364-house-of-cards

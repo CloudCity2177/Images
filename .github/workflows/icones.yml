@@ -1,0 +1,57 @@
+# Reconstruit la police d'icônes quand icons/liste.txt change,
+# puis publie une nouvelle version (tag icones-vN) servie par jsDelivr.
+name: Icônes
+
+on:
+  push:
+    branches: [main]
+    paths: [icons/liste.txt, icons/build.py, .github/workflows/icones.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: icones
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer fonttools
+        run: pip install fonttools brotli
+
+      - name: Fabriquer la police réduite
+        run: python3 icons/build.py
+
+      - name: Publier une nouvelle version
+        run: |
+          git add icons/dist
+          last=$(git tag --list 'icones-v*' | sed 's/icones-v//' | sort -n | tail -1)
+          if [ -n "$last" ] && git diff --cached --quiet "icones-v$last" -- icons/dist; then
+            echo "La police n'a pas changé : on garde icones-v$last." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --quiet || git commit -m "Icônes : nouvelle police réduite"
+          n=$(( ${last:-0} + 1 ))
+          git tag "icones-v$n"
+          git push origin HEAD:main "icones-v$n"
+          url="https://cdn.jsdelivr.net/gh/${GITHUB_REPOSITORY}@icones-v$n/icons/dist/fa-cc.css"
+          {
+            echo "## Version icones-v$n prête"
+            echo
+            echo "Dans **overall_header**, remplace la ligne de la police d'icônes par :"
+            echo
+            echo '```html'
+            echo "<link rel=\"stylesheet\" href=\"$url\">"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
