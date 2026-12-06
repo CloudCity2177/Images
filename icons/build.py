@@ -98,7 +98,7 @@ def main():
         os.remove(os.path.join(DIST, f))
     fontfiles = {}
     for name in FONTS:
-        font = TTFont(io.BytesIO(fetch(f"webfonts/{name}.woff2")))
+        font = TTFont(io.BytesIO(fetch(f"webfonts/{name}.woff2")), recalcTimestamp=False)
         cmap = font.getBestCmap()
         mine = {w for w in keep if (w in brands) == (name == "fa-brands-400")}
         cps = sorted({codes[w] for w in mine if codes[w] in cmap})

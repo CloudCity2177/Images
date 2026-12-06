@@ -26,7 +26,7 @@ jobs:
           python-version: "3.12"
 
       - name: Installer fonttools
-        run: pip install fonttools brotli
+        run: pip install fonttools==4.69.1 brotli==1.2.1
 
       - name: Fabriquer la police réduite
         run: python3 icons/build.py
