@@ -1,6 +1,6 @@
 # Cloud City 2177 : fichiers publics du forum
 
-Ce dépôt contient les fichiers que le forum [Cloud City 2177](https://www.cloudcity2177.com) charge depuis [jsDelivr](https://www.jsdelivr.com), un CDN gratuit qui sert les fichiers des dépôts GitHub publics. Pour l'instant, il n'y a que les icônes.
+Ce dépôt contient les fichiers que le forum [Cloud City 2177](https://www.cloudcity2177.com) charge depuis [jsDelivr](https://www.jsdelivr.com), un CDN gratuit qui sert les fichiers des dépôts GitHub publics. On y trouve les icônes et les images du forum.
 
 Le travail sur les templates se fait dans un autre dépôt, privé. Ici, ne mettez que des fichiers que n'importe quel visiteur peut voir.
 
@@ -41,6 +41,18 @@ Revenir en arrière : remettez l'ancien numéro de version dans overall_header. 
 ```
 
 `fa-solid` donne l'icône pleine. `fa-regular` (contour) n'existe en gratuit que pour une partie des icônes : si elle ne s'affiche pas, passez en `fa-solid`. Les icônes de marques (Discord, etc.) s'écrivent `fa-brands fa-discord` et doivent aussi être ajoutées à la liste.
+
+## Les images
+
+Les images du forum sont dans [`img/`](img/) : `img/svg/` pour les SVG, et `img/zupimages/` pour les copies des images hébergées sur zupimages, rangées avec le même chemin que sur zupimages.
+
+Adresse d'une image via jsDelivr :
+
+```
+https://cdn.jsdelivr.net/gh/CloudCity2177/Images@<version>/img/<chemin>
+```
+
+`<version>` est un numéro de commit ou un tag : comme pour les icônes, on fige la version pour qu'une modification ici ne change jamais le forum sans qu'on le décide. Pour ajouter une image, déposez-la dans `img/` (sur GitHub : « Add file » → « Upload files »), puis utilisez l'adresse avec le numéro du nouveau commit.
 
 ## Travailler depuis Windows (facultatif)
 
