@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Fabrique une version réduite de Font Awesome Free avec seulement les icônes de liste.txt.
+"""Fabrique une version réduite de Font Awesome Free avec seulement les icônes de liste.txt,
+et une version réduite de Material Symbols Outlined avec les icônes de material.txt.
 
 Usage : python3 icons/build.py   (depuis la racine du dépôt)
 Dépendances : pip install fonttools brotli
-Écrit icons/dist/ : fa-cc.css + une police .woff2 par style utilisé.
+Écrit icons/dist/ : fa-cc.css + une police .woff2 par style utilisé + material-cc.woff2.
 """
 import hashlib, io, os, re, sys, urllib.request
 from fontTools.ttLib import TTFont
@@ -31,17 +32,17 @@ def fetch(path):
         return f.read()
 
 
-def read_list():
+def read_list(fichier="liste.txt", prefixe="fa-"):
     names = []
-    with open(os.path.join(HERE, "liste.txt"), encoding="utf-8") as f:
+    with open(os.path.join(HERE, fichier), encoding="utf-8") as f:
         for n, line in enumerate(f, 1):
             line = line.split("#", 1)[0].strip()
             if not line:
                 continue
             for word in line.split():
                 word = word.lower()
-                if not word.startswith("fa-"):
-                    word = "fa-" + word
+                if prefixe and not word.startswith(prefixe):
+                    word = prefixe + word
                 names.append((word, n))
     return names
 
@@ -142,6 +143,34 @@ def main():
     with open(os.path.join(DIST, "fa-cc.css"), "w", encoding="utf-8") as f:
         f.write(text)
     print(f"fa-cc.css: {len(keep)} icônes, {len(text.encode())} octets")
+    material()
+
+
+# Material Symbols Outlined (version mobile de Forumactif) : Google Fonts fabrique lui-même la
+# police réduite à partir des noms (paramètre icon_names), ligatures et codes compris.
+MATERIAL_CSS = ("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:"
+                "opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block&icon_names=")
+NAVIGATEUR = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+
+
+def material():
+    wanted = sorted({w for w, _ in read_list("material.txt", prefixe="")})
+    bad = [w for w in wanted if not re.fullmatch(r"[a-z0-9_]+", w)]
+    if bad:
+        sys.exit("Noms invalides dans material.txt (minuscules, chiffres et _ seulement) : " + " ".join(bad))
+    if not wanted:
+        return
+    req = urllib.request.Request(MATERIAL_CSS + ",".join(wanted), headers={"User-Agent": NAVIGATEUR})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        css = r.read().decode("utf-8")
+    m = re.search(r"url\((https://fonts\.gstatic\.com/[^)]+)\) format\('woff2'\)", css)
+    if not m:
+        sys.exit("Google Fonts n'a pas renvoyé de police woff2 :\n" + css[:500])
+    with urllib.request.urlopen(m.group(1), timeout=60) as r:
+        data = r.read()
+    with open(os.path.join(DIST, "material-cc.woff2"), "wb") as f:
+        f.write(data)
+    print(f"material-cc.woff2: {len(wanted)} icônes, {len(data)} octets")
 
 
 MODIFIERS = re.compile(r"^fa-(solid|regular|brands|classic|fw|lg|sm|xs|xl|2xs|2xl|\d+x|spin|spin-pulse|spin-reverse|pulse|beat|beat-fade|fade|bounce|flip|shake|border|pull-left|pull-right|pull-start|pull-end|li|ul|stack|stack-1x|stack-2x|inverse|rotate-\d+|rotate-by|flip-horizontal|flip-vertical|flip-both|width-auto)$")

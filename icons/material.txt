@@ -1,0 +1,13 @@
+# Icônes Material Symbols de la version mobile (police material-cc.woff2).
+# Un nom par ligne ou plusieurs par ligne, en minuscules (ex. arrow_back).
+# Le texte après # est un commentaire. Une icône absente de cette liste s'affiche vide sur mobile.
+# Noms : https://fonts.google.com/icons?icon.set=Material+Symbols
+
+access_time add add_a_photo arrow_back brightness_6 chat chat_bubble
+chevron_left chevron_right close code comment cookie date_range delete description
+desktop_windows done edit error_outline expand_less expand_more first_page flag format_quote
+forum group_add highlight_off history home key keyboard_arrow_down keyboard_arrow_up last_page
+local_offer lock lock_outline login logout mail menu message mms mode_edit monetization_on
+more_horiz more_vert navigate_before navigate_next notifications notifications_active people person
+person_add phone_android power_settings_new redeem remove remove_red_eye reply save search send
+settings textsms thumb_down thumb_up update visibility warning whatshot

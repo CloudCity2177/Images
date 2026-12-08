@@ -5,7 +5,7 @@ name: Icônes
 on:
   push:
     branches: [main]
-    paths: [icons/liste.txt, icons/build.py, .github/workflows/icones.yml]
+    paths: [icons/liste.txt, icons/material.txt, icons/build.py, .github/workflows/icones.yml]
   workflow_dispatch:
 
 permissions:
