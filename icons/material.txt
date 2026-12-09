@@ -11,3 +11,5 @@ local_offer lock lock_outline login logout mail menu message mms mode_edit monet
 more_horiz more_vert navigate_before navigate_next notifications notifications_active people person
 person_add phone_android power_settings_new redeem remove remove_red_eye reply save search send
 settings textsms thumb_down thumb_up update visibility warning whatshot
+# Réponse rapide (connecté) : bouton d'envoi d'image ajouté par Forumactif
+camera_enhance
