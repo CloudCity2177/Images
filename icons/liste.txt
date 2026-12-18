@@ -57,6 +57,25 @@ fa-key
 fa-envelope
 fa-reply
 
+# --- Admin Panel ---
+fa-arrow-left
+fa-box
+fa-boxes-stacked
+fa-circle-stop
+fa-clock-rotate-left
+fa-cloud-arrow-up
+fa-code-compare
+fa-floppy-disk
+fa-list-check
+fa-lock-open
+fa-minus
+fa-money-bill-transfer
+fa-rotate
+fa-rotate-left
+fa-rotate-right
+fa-wallet
+fa-wand-magic-sparkles
+
 # --- Utilisées dans des messages publics du forum (relevé du 6 décembre 2026) ---
 fa-address-card                 # /t427-aisha-sky-above-earth-below-and-peace-within
 fa-adn                          # /t1857-religions
